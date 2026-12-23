@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/fahrulrahmad21-max/cat-shoe-peace-treaty/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
 [![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/fahrulrahmad21-max/cat-shoe-peace-treaty/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
 
-{description}
+A one-line excuse for being late because the cat sat on both shoes and would not move.
 
 ## Run it
 
